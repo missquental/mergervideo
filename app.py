@@ -1,5 +1,5 @@
 import streamlit as st
-from moviepy.editor import VideoFileClip, AudioFileClip
+from moviepy.editor import VideoFileClip, AudioFileClip, concatenate_videoclips
 import tempfile
 import os
 
